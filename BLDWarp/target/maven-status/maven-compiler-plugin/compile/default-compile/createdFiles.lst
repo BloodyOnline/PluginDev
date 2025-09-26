@@ -1,0 +1,3 @@
+org\bloody\bLDWarp\BLDWarp.class
+org\bloody\bLDWarp\command\WarpCommand.class
+org\bloody\bLDWarp\database\DatabaseManager.class

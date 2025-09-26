@@ -1,0 +1,9 @@
+name: BLDWarp
+version: '1.0-SNAPSHOT'
+main: org.bloody.bLDWarp.BLDWarp
+api-version: '1.21'
+
+commands:
+  워프:
+    description: "워프 시스템"
+    usage: "/워프"
